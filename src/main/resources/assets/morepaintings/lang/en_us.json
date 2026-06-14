@@ -1,0 +1,15 @@
+{
+  "itemGroup.morepaintings.tab": "More Paintings",
+  "item.morepaintings.custom_painting": "Custom Painting",
+  "screen.morepaintings.title": "More Paintings Uploader",
+  "screen.morepaintings.byline": "Mod made by Dandusnehith",
+  "screen.morepaintings.image_name": "Painting Name",
+  "screen.morepaintings.upload_png": "Upload PNG",
+  "screen.morepaintings.apply": "Save Painting",
+  "screen.morepaintings.cancel": "Cancel",
+  "screen.morepaintings.selected_file": "Selected File: %s",
+  "screen.morepaintings.detected_size": "Detected Size: %sx%s",
+  "tooltip.morepaintings.upload_hint": "Right-click to upload a PNG",
+  "tooltip.morepaintings.author_hint": "More Paintings by Dandusnehith",
+  "tooltip.morepaintings.no_png": "No PNG uploaded yet"
+}

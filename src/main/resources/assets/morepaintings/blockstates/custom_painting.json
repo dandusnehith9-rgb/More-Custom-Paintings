@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "morepaintings:block/custom_painting" },
+    "facing=south": { "model": "morepaintings:block/custom_painting" },
+    "facing=west": { "model": "morepaintings:block/custom_painting" },
+    "facing=east": { "model": "morepaintings:block/custom_painting" }
+  }
+}
